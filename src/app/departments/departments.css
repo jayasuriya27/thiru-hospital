@@ -1,0 +1,586 @@
+
+/* ========================================
+   DEPARTMENTS IMAGE BANNER
+======================================== */
+
+.departments-banner {
+  position: relative;
+  width: 100%;
+  height: 350px;
+  overflow: hidden;
+  background-color: #eaeef5;
+}
+
+.departments-banner-slide {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+}
+
+.departments-banner-slide.active {
+  opacity: 1;
+}
+
+/* Banner Text Overlay */
+
+.departments-banner-overlay {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+  background: linear-gradient(
+    90deg,
+    rgba(5, 35, 55, 0.75),
+    rgba(5, 35, 55, 0.25)
+  );
+}
+
+.departments-banner-text {
+  width: 100%;
+  max-width: 1100px;
+  color: #ffffff;
+  text-align: left;
+}
+
+.departments-banner-text span {
+  display: block;
+  margin-bottom: 15px;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+.departments-banner-text h1 {
+  max-width: 750px;
+  margin: 0 0 15px;
+  color: #ffffff;
+  font-size: 42px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.departments-banner-text p {
+  margin: 0;
+  color: #ffffff;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+/* Banner Mobile */
+
+@media (max-width: 640px) {
+  .departments-banner {
+    height: 250px;
+  }
+
+  .departments-banner-overlay {
+    padding: 20px;
+  }
+
+  .departments-banner-text h1 {
+    font-size: 27px;
+  }
+
+  .departments-banner-text span {
+    font-size: 11px;
+  }
+
+  .departments-banner-text p {
+    font-size: 14px;
+  }
+}
+
+
+/* ========================================
+   DEPARTMENTS SECTION
+======================================== */
+
+.departments-section {
+  padding-top: 32px;
+  padding-bottom: 40px;
+}
+
+.departments-heading {
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.departments-heading > span {
+  color: #004ac9;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.departments-heading h2 {
+  color: #102952;
+  font-size: 32px;
+  font-weight: 700;
+  margin: 10px 0;
+}
+
+.departments-heading p {
+  color: #64748b;
+  font-size: 15px;
+  max-width: 600px;
+  margin: 0 auto;
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   DEPARTMENT GRID
+======================================== */
+
+.department-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   DEPARTMENT CARD
+======================================== */
+
+.department-card {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 15px rgba(15, 50, 70, 0.07);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.department-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(15, 50, 70, 0.12);
+}
+
+
+/* Department Card Image */
+
+.department-card-image {
+  width: 100%;
+  flex: 0 0 55%;
+  min-height: 0;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.department-card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+
+/* Department Card Content */
+
+.department-card-content {
+  flex: 1;
+  min-height: 0;
+  padding: 12px 10px;
+  text-align: center;
+  background: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.department-card-content h3 {
+  color: #102952;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.35;
+  margin: 0 0 10px;
+}
+
+.department-doctors-link {
+  display: inline-block;
+  color: #004ac9;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.department-doctors-link:hover {
+  color: #043588;
+}
+
+
+/* ========================================
+   DEPARTMENT TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1024px) {
+  .department-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+    max-width: 100%;
+  }
+
+  .department-card-content h3 {
+    font-size: 17px;
+  }
+}
+
+
+/* ========================================
+   DEPARTMENT MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 640px) {
+  .departments-section {
+    padding-top: 35px;
+    padding-bottom: 45px;
+  }
+
+  .departments-heading {
+    margin-bottom: 25px;
+  }
+
+  .departments-heading h2 {
+    font-size: 26px;
+  }
+
+  .departments-heading p {
+    font-size: 14px;
+  }
+
+  .department-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    max-width: 100%;
+  }
+
+  .department-card {
+    border-radius: 10px;
+  }
+
+  .department-card-image {
+    flex-basis: 55%;
+  }
+
+  .department-card-content {
+    padding: 8px 5px;
+  }
+
+  .department-card-content h3 {
+    font-size: 15px;
+    line-height: 1.3;
+    margin-bottom: 7px;
+  }
+
+  .department-doctors-link {
+    font-size: 12px;
+  }
+}
+
+
+/* ========================================
+   DOCTORS PAGE
+======================================== */
+
+.doctors-section {
+  padding-top: 36px;
+  padding-bottom: 44px;
+}
+
+.doctors-heading {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.doctors-heading span {
+  color: #004ac9;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.doctors-heading h1 {
+  color: #102952;
+  font-size: 32px;
+  margin: 10px 0;
+}
+
+.doctors-heading p {
+  color: #64748b;
+  font-size: 15px;
+}
+
+
+/* ========================================
+   DOCTORS GRID
+======================================== */
+
+.doctors-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  width: 100%;
+  max-width: 1250px;
+  margin: 0 auto;
+}
+
+
+/* ========================================
+   DOCTOR CARD
+======================================== */
+
+.doctor-card {
+  overflow: hidden;
+  background: #ffffff;
+  border: 1.5px solid #b8d2ff;
+  border-radius: 20px;
+  box-shadow: 0 5px 18px rgba(15, 50, 70, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.doctor-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(15, 50, 70, 0.13);
+}
+
+
+/* ========================================
+   DOCTOR IMAGE
+======================================== */
+
+.doctor-image-wrapper {
+  position: relative;
+  width: 100%;
+  height: 280px;
+  overflow: hidden;
+  background: #f1f5f9;
+}
+
+.doctor-profile-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  display: block;
+}
+
+
+/* ========================================
+   DOCTOR DETAILS
+======================================== */
+
+.doctor-card-content {
+  padding: 22px 20px 25px;
+  min-height: 0;
+  background: #ffffff;
+}
+
+/* Doctor Name - Black and Bold */
+
+.doctor-card-content h2 {
+  color: #000000;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0 0 10px;
+}
+
+/* Qualification - Original Blue Colour */
+
+.doctor-qualification {
+  color: #004ac9;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.6;
+  margin: 0 0 18px;
+}
+
+
+/* ========================================
+   EXPERIENCE AND CONSULTATION TIME
+======================================== */
+
+.doctor-info {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.doctor-info-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #000000;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.doctor-info-icon {
+  width: 32px;
+  height: 32px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #f1f1f1;
+  color: #000000;
+  font-size: 19px;
+}
+
+
+/* ========================================
+   DOCTORS TABLET
+======================================== */
+
+@media (max-width: 1024px) {
+  .doctors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+}
+
+
+/* ========================================
+   DOCTORS MOBILE
+======================================== */
+
+@media (max-width: 640px) {
+  .doctors-section {
+    padding-top: 35px;
+    padding-bottom: 45px;
+  }
+
+  .doctors-heading h1 {
+    font-size: 25px;
+  }
+
+  .doctors-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .doctor-card {
+    border-radius: 12px;
+  }
+
+  .doctor-image-wrapper {
+    height: 180px;
+  }
+
+  .doctor-profile-image {
+    object-position: center 20%;
+  }
+
+  .doctor-card-content {
+    padding: 12px 10px 16px;
+    min-height: 0;
+  }
+
+  /* Mobile Doctor Name */
+
+  .doctor-card-content h2 {
+    color: #000000;
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 8px;
+  }
+
+  /* Mobile Qualification */
+
+  .doctor-qualification {
+    color: #004ac9;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 12px;
+  }
+
+  .doctor-info {
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  .doctor-info-item {
+    color: #000000;
+    font-size: 12px;
+    font-weight: 400;
+    gap: 6px;
+  }
+
+  .doctor-info-icon {
+    width: 25px;
+    height: 25px;
+    font-size: 15px;
+  }
+}
+
+
+/* ========================================
+   BACK TO DEPARTMENTS
+======================================== */
+
+.doctors-back {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin-top: 24px;
+  text-align: center;
+}
+
+.doctors-back a {
+  display: inline-block;
+  color: #004ac9;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.doctors-back a:hover {
+  color: #043588;
+}
+.doctor-image-wrapper {
+  position: relative;
+}
+
+.doctor-specialist-badge {
+  position: absolute;
+  bottom: 15px;
+  left: 15px;
+  background: #004ac9;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 7px 13px;
+  border-radius: 20px;
+  z-index: 2;
+  margin: 0;
+}
